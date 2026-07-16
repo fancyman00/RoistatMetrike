@@ -1,0 +1,25 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+app/.env
+app/config.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Data / DB (may contain PII)
+data/*.db
+*.db
+*.sqlite3
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
